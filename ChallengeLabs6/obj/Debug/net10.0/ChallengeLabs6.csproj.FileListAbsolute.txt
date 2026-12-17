@@ -1,0 +1,16 @@
+C:\Users\calma\source\repos\ChallengeLabs6\bin\Debug\net10.0\ChallengeLabs6.exe
+C:\Users\calma\source\repos\ChallengeLabs6\bin\Debug\net10.0\ChallengeLabs6.deps.json
+C:\Users\calma\source\repos\ChallengeLabs6\bin\Debug\net10.0\ChallengeLabs6.runtimeconfig.json
+C:\Users\calma\source\repos\ChallengeLabs6\bin\Debug\net10.0\ChallengeLabs6.runtimeconfig.dev.json
+C:\Users\calma\source\repos\ChallengeLabs6\bin\Debug\net10.0\ChallengeLabs6.dll
+C:\Users\calma\source\repos\ChallengeLabs6\bin\Debug\net10.0\ChallengeLabs6.pdb
+C:\Users\calma\source\repos\ChallengeLabs6\obj\Debug\net10.0\ChallengeLabs6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\calma\source\repos\ChallengeLabs6\obj\Debug\net10.0\ChallengeLabs6.AssemblyInfoInputs.cache
+C:\Users\calma\source\repos\ChallengeLabs6\obj\Debug\net10.0\ChallengeLabs6.AssemblyInfo.cs
+C:\Users\calma\source\repos\ChallengeLabs6\obj\Debug\net10.0\ChallengeLabs6.csproj.CoreCompileInputs.cache
+C:\Users\calma\source\repos\ChallengeLabs6\obj\Debug\net10.0\ChallengeLabs6.dll
+C:\Users\calma\source\repos\ChallengeLabs6\obj\Debug\net10.0\refint\ChallengeLabs6.dll
+C:\Users\calma\source\repos\ChallengeLabs6\obj\Debug\net10.0\ChallengeLabs6.pdb
+C:\Users\calma\source\repos\ChallengeLabs6\obj\Debug\net10.0\ChallengeLabs6.genruntimeconfig.cache
+C:\Users\calma\source\repos\ChallengeLabs6\obj\Debug\net10.0\ref\ChallengeLabs6.dll
+C:\Users\calma\source\repos\ChallengeLabs6\obj\Debug\net10.0\Challeng.08AB5301.Up2Date
